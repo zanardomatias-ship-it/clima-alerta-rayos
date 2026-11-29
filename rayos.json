@@ -1,39 +1,8 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2026-11-29T10:26:37.608592+00:00",
+  "actualizadoEn": "2026-11-29T11:19:07.726604+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 5,
-  "rayos": [
-    {
-      "lat": -40.15196,
-      "lon": -71.82517,
-      "horaArchivo": "2026-11-29T10:24:40+00:00",
-      "tipo": "deteccion_satelital"
-    },
-    {
-      "lat": -39.82545,
-      "lon": -67.29044,
-      "horaArchivo": "2026-11-29T10:24:40+00:00",
-      "tipo": "deteccion_satelital"
-    },
-    {
-      "lat": -40.02108,
-      "lon": -59.11133,
-      "horaArchivo": "2026-11-29T10:24:20+00:00",
-      "tipo": "deteccion_satelital"
-    },
-    {
-      "lat": -37.32539,
-      "lon": -53.36365,
-      "horaArchivo": "2026-11-29T10:23:40+00:00",
-      "tipo": "deteccion_satelital"
-    },
-    {
-      "lat": -40.14301,
-      "lon": -67.64836,
-      "horaArchivo": "2026-11-29T10:23:20+00:00",
-      "tipo": "deteccion_satelital"
-    }
-  ]
+  "cantidad": 0,
+  "rayos": []
 }
