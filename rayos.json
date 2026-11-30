@@ -1,896 +1,1418 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2026-11-30T12:57:22.489191+00:00",
+  "actualizadoEn": "2026-11-30T14:25:30.541744+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 148,
+  "cantidad": 235,
   "rayos": [
     {
-      "lat": -40.2364,
-      "lon": -57.99989,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.421,
+      "lon": -54.29552,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09705,
-      "lon": -60.38136,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -22.95447,
+      "lon": -54.60395,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.33013,
-      "lon": -59.47299,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -22.93856,
+      "lon": -54.6069,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1649,
-      "lon": -60.44777,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -23.43667,
+      "lon": -60.09941,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.93332,
-      "lon": -59.92817,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -22.89189,
+      "lon": -54.65357,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17848,
-      "lon": -60.30833,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -40.80795,
+      "lon": -56.42129,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11297,
-      "lon": -60.3955,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -22.79682,
+      "lon": -54.63456,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17382,
-      "lon": -60.40823,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.36693,
+      "lon": -53.8544,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09263,
-      "lon": -60.25361,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -23.1687,
+      "lon": -59.96216,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08726,
-      "lon": -60.36312,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.40879,
+      "lon": -54.30437,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.4074,
-      "lon": -57.84266,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.53989,
+      "lon": -54.84811,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17914,
-      "lon": -60.33783,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.35976,
+      "lon": -54.26527,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16243,
-      "lon": -60.4185,
-      "horaArchivo": "2026-11-30T12:56:40+00:00",
+      "lat": -21.33889,
+      "lon": -53.9146,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17283,
-      "lon": -60.41178,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -22.92035,
+      "lon": -54.60976,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.94053,
-      "lon": -59.89825,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -21.61296,
+      "lon": -54.84757,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.12175,
-      "lon": -60.37601,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -24.30955,
+      "lon": -60.67999,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.15994,
-      "lon": -60.42639,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -40.76997,
+      "lon": -56.66928,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.78436,
-      "lon": -60.69565,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -21.40582,
+      "lon": -54.2741,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1811,
-      "lon": -60.32703,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -23.14669,
+      "lon": -59.44088,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08908,
-      "lon": -60.40159,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -22.95354,
+      "lon": -54.60495,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13547,
-      "lon": -60.28457,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -21.5556,
+      "lon": -54.77182,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.87904,
-      "lon": -60.79479,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -21.60671,
+      "lon": -54.9376,
+      "horaArchivo": "2026-11-30T14:24:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.75509,
-      "lon": -60.34186,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -21.17933,
+      "lon": -53.87165,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16574,
-      "lon": -60.42019,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -22.79707,
+      "lon": -54.6339,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.32105,
-      "lon": -57.93312,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -40.95803,
+      "lon": -55.50373,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.95812,
-      "lon": -60.5773,
-      "horaArchivo": "2026-11-30T12:56:20+00:00",
+      "lat": -23.15323,
+      "lon": -59.43661,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.39514,
-      "lon": -57.74024,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -39.84585,
+      "lon": -63.6778,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.72544,
-      "lon": -64.12269,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -39.92601,
+      "lon": -63.71716,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13075,
-      "lon": -60.42097,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -22.83953,
+      "lon": -55.50285,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09807,
-      "lon": -60.33446,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.37,
+      "lon": -54.29589,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.12453,
-      "lon": -60.36082,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -22.95507,
+      "lon": -54.61266,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.23596,
-      "lon": -57.99797,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.25627,
+      "lon": -53.86958,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17281,
-      "lon": -60.41459,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -23.20484,
+      "lon": -60.32014,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09974,
-      "lon": -60.32484,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.33816,
+      "lon": -53.89865,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17005,
-      "lon": -60.40905,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.54787,
+      "lon": -54.83255,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.40654,
-      "lon": -57.84404,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.62589,
+      "lon": -55.0202,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13642,
-      "lon": -59.40694,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -22.89676,
+      "lon": -54.60792,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09493,
-      "lon": -60.41935,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -21.3915,
+      "lon": -54.25553,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.20273,
-      "lon": -60.3928,
-      "horaArchivo": "2026-11-30T12:56:00+00:00",
+      "lat": -22.89965,
+      "lon": -54.61403,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.23614,
-      "lon": -57.99977,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.34163,
+      "lon": -53.82681,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16897,
-      "lon": -60.41473,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -22.95316,
+      "lon": -54.60339,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09571,
-      "lon": -60.40259,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -23.92933,
+      "lon": -59.62353,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09551,
-      "lon": -60.41798,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.62004,
+      "lon": -54.93404,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.90207,
-      "lon": -59.86177,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -22.15396,
+      "lon": -55.32257,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.89053,
-      "lon": -59.84817,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.55543,
+      "lon": -54.77148,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1711,
-      "lon": -60.41026,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -39.75623,
+      "lon": -63.6859,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11421,
-      "lon": -60.36646,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.35869,
+      "lon": -54.28551,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1424,
-      "lon": -60.41122,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.37162,
+      "lon": -53.86959,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.73969,
-      "lon": -60.61252,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.3284,
+      "lon": -54.28885,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.34478,
-      "lon": -57.94459,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.47696,
+      "lon": -54.79028,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.26071,
-      "lon": -59.37318,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -21.31237,
+      "lon": -54.0382,
+      "horaArchivo": "2026-11-30T14:24:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16139,
-      "lon": -60.31532,
-      "horaArchivo": "2026-11-30T12:55:40+00:00",
+      "lat": -22.87583,
+      "lon": -54.61863,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.0957,
-      "lon": -60.40436,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.4122,
+      "lon": -54.21703,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.45487,
-      "lon": -59.19469,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.37193,
+      "lon": -53.84636,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13155,
-      "lon": -60.41286,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -22.9544,
+      "lon": -54.59825,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.38758,
-      "lon": -57.84838,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.3614,
+      "lon": -54.28319,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1517,
-      "lon": -60.45759,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.327,
+      "lon": -54.02057,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09417,
-      "lon": -60.25058,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.34145,
+      "lon": -53.84975,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.07868,
-      "lon": -60.45279,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.95784,
+      "lon": -56.60746,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10376,
-      "lon": -60.41704,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -40.76315,
+      "lon": -56.6871,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.86391,
-      "lon": -60.83746,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -22.87551,
+      "lon": -54.6201,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17075,
-      "lon": -60.40484,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.41004,
+      "lon": -54.27514,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.76192,
-      "lon": -60.72628,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -22.95369,
+      "lon": -54.61155,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.59821,
-      "lon": -60.78285,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -22.93247,
+      "lon": -54.61348,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.46619,
-      "lon": -60.87885,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.53119,
+      "lon": -54.83939,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.4497,
-      "lon": -60.93738,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -22.80721,
+      "lon": -54.6335,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08605,
-      "lon": -60.38024,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.34535,
+      "lon": -53.87646,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17303,
-      "lon": -60.31678,
-      "horaArchivo": "2026-11-30T12:55:20+00:00",
+      "lat": -21.35578,
+      "lon": -55.72568,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09852,
-      "lon": -60.33429,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.35204,
+      "lon": -54.28596,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.93212,
-      "lon": -59.93785,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -22.95336,
+      "lon": -54.60589,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.91449,
-      "lon": -59.90005,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.62978,
+      "lon": -54.84688,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16011,
-      "lon": -60.42542,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.33522,
+      "lon": -54.02604,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11202,
-      "lon": -60.41308,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.37191,
+      "lon": -53.84525,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1777,
-      "lon": -60.26274,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -25.17383,
+      "lon": -61.59171,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09532,
-      "lon": -60.39445,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.49197,
+      "lon": -54.25996,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.70266,
-      "lon": -60.58857,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -22.91037,
+      "lon": -54.61331,
+      "horaArchivo": "2026-11-30T14:24:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.15843,
-      "lon": -60.41331,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.1826,
+      "lon": -53.86397,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09924,
-      "lon": -60.25043,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.35976,
+      "lon": -53.9029,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.23297,
-      "lon": -57.98106,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.52158,
+      "lon": -54.83715,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08598,
-      "lon": -60.42881,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -39.94952,
+      "lon": -63.82434,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.31882,
-      "lon": -57.95038,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -23.10359,
+      "lon": -59.3229,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.66104,
-      "lon": -60.32122,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.32523,
+      "lon": -54.00207,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.15533,
-      "lon": -60.41055,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -21.34457,
+      "lon": -54.19807,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17478,
-      "lon": -60.34234,
-      "horaArchivo": "2026-11-30T12:55:00+00:00",
+      "lat": -22.94761,
+      "lon": -54.60587,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08046,
-      "lon": -60.44936,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -23.42978,
+      "lon": -55.74644,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13382,
-      "lon": -60.41636,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -22.79738,
+      "lon": -54.63372,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11046,
-      "lon": -60.32382,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.22576,
+      "lon": -53.90495,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.32232,
-      "lon": -59.48309,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.34615,
+      "lon": -53.84664,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.22998,
-      "lon": -58.00138,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.33486,
+      "lon": -54.28807,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10839,
-      "lon": -60.41336,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.5711,
+      "lon": -54.86243,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.24558,
-      "lon": -59.38497,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -23.36472,
+      "lon": -59.4712,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.1635,
-      "lon": -60.41785,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.3265,
+      "lon": -54.02641,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.99188,
-      "lon": -61.06926,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.36371,
+      "lon": -54.28481,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.76162,
-      "lon": -60.65615,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -23.12246,
+      "lon": -59.48795,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10017,
-      "lon": -60.2501,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.4984,
+      "lon": -54.78601,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.14063,
-      "lon": -60.36829,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -22.95276,
+      "lon": -54.62141,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.95233,
-      "lon": -60.56855,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -21.40226,
+      "lon": -54.29935,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.39041,
-      "lon": -57.84904,
-      "horaArchivo": "2026-11-30T12:54:40+00:00",
+      "lat": -39.76234,
+      "lon": -63.69299,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13855,
-      "lon": -60.42301,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.3402,
+      "lon": -53.89314,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.94324,
-      "lon": -59.93216,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -22.79716,
+      "lon": -54.63341,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.12389,
-      "lon": -60.41295,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -23.39545,
+      "lon": -59.52664,
+      "horaArchivo": "2026-11-30T14:23:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10208,
-      "lon": -60.40041,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -24.28596,
+      "lon": -60.69263,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17882,
-      "lon": -60.41935,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.36933,
+      "lon": -54.29957,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10931,
-      "lon": -60.42253,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -22.87596,
+      "lon": -54.6196,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09624,
-      "lon": -60.36023,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -23.12622,
+      "lon": -59.46253,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.01924,
-      "lon": -59.20726,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.41199,
+      "lon": -54.26106,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.73313,
-      "lon": -64.17631,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -22.9557,
+      "lon": -54.60452,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.16051,
-      "lon": -60.4186,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.36151,
+      "lon": -53.85695,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.90309,
-      "lon": -59.91041,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -22.79862,
+      "lon": -54.63447,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10163,
-      "lon": -60.40368,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.40278,
+      "lon": -54.30595,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.3209,
-      "lon": -57.95882,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -21.51724,
+      "lon": -54.79914,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09857,
-      "lon": -60.3339,
-      "horaArchivo": "2026-11-30T12:54:20+00:00",
+      "lat": -22.91705,
+      "lon": -54.61121,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.92919,
-      "lon": -59.93422,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.95769,
+      "lon": -56.59911,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.0837,
-      "lon": -60.32848,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -22.95259,
+      "lon": -54.61158,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09566,
-      "lon": -60.36354,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.3784,
+      "lon": -54.27298,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09575,
-      "lon": -60.41845,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -24.29207,
+      "lon": -60.85007,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.12502,
-      "lon": -59.40146,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.34399,
+      "lon": -53.85268,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.14208,
-      "lon": -60.41194,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -22.89643,
+      "lon": -54.61526,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09728,
-      "lon": -60.33474,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.62164,
+      "lon": -54.93481,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.38544,
-      "lon": -57.84988,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.36552,
+      "lon": -54.2818,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11897,
-      "lon": -60.41352,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -39.88409,
+      "lon": -63.68616,
+      "horaArchivo": "2026-11-30T14:23:20+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.73917,
-      "lon": -64.01285,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -23.16433,
+      "lon": -59.47417,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.78593,
-      "lon": -60.38857,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.34092,
+      "lon": -53.90893,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.0905,
-      "lon": -60.40006,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.48322,
+      "lon": -54.85063,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.15834,
-      "lon": -60.42401,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -22.87505,
+      "lon": -54.61941,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.31842,
-      "lon": -57.97642,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.41023,
+      "lon": -54.25381,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11767,
-      "lon": -60.41546,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -40.92921,
+      "lon": -55.51947,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.17594,
-      "lon": -60.26302,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.36491,
+      "lon": -54.28768,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.73649,
-      "lon": -60.64189,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -23.46071,
+      "lon": -55.76094,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08577,
-      "lon": -60.42506,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -40.0674,
+      "lon": -63.80191,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.23538,
-      "lon": -57.99585,
-      "horaArchivo": "2026-11-30T12:54:00+00:00",
+      "lat": -21.24099,
+      "lon": -53.88683,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.06764,
-      "lon": -60.33839,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.38483,
+      "lon": -54.26316,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.23514,
-      "lon": -58.00103,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -22.79782,
+      "lon": -54.63395,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.3185,
-      "lon": -57.97602,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -22.95488,
+      "lon": -54.60425,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.13174,
-      "lon": -60.4278,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.34242,
+      "lon": -53.84859,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.19708,
-      "lon": -60.33295,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -23.07142,
+      "lon": -59.33505,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.06061,
-      "lon": -60.39564,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.55949,
+      "lon": -54.85683,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.73117,
-      "lon": -60.68825,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -23.03194,
+      "lon": -59.31246,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.10017,
-      "lon": -60.2493,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.41064,
+      "lon": -54.27391,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08696,
-      "lon": -60.41881,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -22.94585,
+      "lon": -54.60622,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09159,
-      "lon": -60.34673,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -39.84,
+      "lon": -63.70784,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.15651,
-      "lon": -60.44036,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.32991,
+      "lon": -54.21362,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09595,
-      "lon": -60.41792,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.36401,
+      "lon": -53.86933,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.09896,
-      "lon": -60.30054,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.3355,
+      "lon": -54.02539,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.08117,
-      "lon": -60.41924,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.40865,
+      "lon": -54.29552,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.11653,
-      "lon": -60.41951,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -22.94136,
+      "lon": -54.60734,
+      "horaArchivo": "2026-11-30T14:23:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -23.24029,
-      "lon": -59.37979,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -22.79613,
+      "lon": -54.64992,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -40.31938,
-      "lon": -57.97501,
-      "horaArchivo": "2026-11-30T12:53:40+00:00",
+      "lat": -21.34601,
+      "lon": -53.90625,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.95515,
+      "lon": -56.60204,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.35839,
+      "lon": -54.28185,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.0815,
+      "lon": -59.34718,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.95385,
+      "lon": -54.60317,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.50646,
+      "lon": -54.85016,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.34907,
+      "lon": -53.84655,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.90045,
+      "lon": -54.61386,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -24.44175,
+      "lon": -60.8205,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.3726,
+      "lon": -54.23442,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.89932,
+      "lon": -54.61842,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.25665,
+      "lon": -53.85067,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -40.55077,
+      "lon": -56.97854,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -40.68052,
+      "lon": -56.951,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.38072,
+      "lon": -54.27702,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.37347,
+      "lon": -53.85857,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.79585,
+      "lon": -54.63289,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.93887,
+      "lon": -54.57553,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.33461,
+      "lon": -54.02506,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -39.83218,
+      "lon": -63.71699,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.36691,
+      "lon": -54.28102,
+      "horaArchivo": "2026-11-30T14:22:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.35331,
+      "lon": -53.85397,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.08645,
+      "lon": -59.31139,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -24.29654,
+      "lon": -60.72702,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.11017,
+      "lon": -59.46762,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.4604,
+      "lon": -55.81711,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.4074,
+      "lon": -53.90049,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.3795,
+      "lon": -54.28091,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.20183,
+      "lon": -53.88425,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.39793,
+      "lon": -54.33347,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -39.85605,
+      "lon": -63.68082,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.56481,
+      "lon": -54.88824,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.33587,
+      "lon": -54.02486,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.25899,
+      "lon": -53.86362,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.32742,
+      "lon": -54.28852,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.47578,
+      "lon": -54.78531,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.35587,
+      "lon": -53.8489,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.36822,
+      "lon": -54.19449,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.12742,
+      "lon": -59.75091,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.32849,
+      "lon": -54.25178,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.92208,
+      "lon": -54.61045,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.39742,
+      "lon": -54.27676,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.40902,
+      "lon": -53.83991,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.93674,
+      "lon": -54.62343,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.38763,
+      "lon": -55.82589,
+      "horaArchivo": "2026-11-30T14:22:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.4606,
+      "lon": -55.74589,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.34783,
+      "lon": -54.28743,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.47656,
+      "lon": -54.78498,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.95651,
+      "lon": -59.74181,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.37487,
+      "lon": -53.86093,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.87503,
+      "lon": -54.61913,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.3948,
+      "lon": -54.27686,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.24238,
+      "lon": -53.87793,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.9595,
+      "lon": -56.60402,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.51621,
+      "lon": -54.87246,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.91483,
+      "lon": -54.61207,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.34783,
+      "lon": -53.91998,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.41795,
+      "lon": -59.52797,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.95441,
+      "lon": -54.61802,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.36961,
+      "lon": -54.28458,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.41049,
+      "lon": -54.27507,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.79755,
+      "lon": -54.63507,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -39.74032,
+      "lon": -63.57991,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.3354,
+      "lon": -54.02558,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.20089,
+      "lon": -60.31425,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.38426,
+      "lon": -54.27644,
+      "horaArchivo": "2026-11-30T14:22:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.39591,
+      "lon": -54.3278,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.92603,
+      "lon": -54.60991,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.48748,
+      "lon": -54.85493,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -24.31306,
+      "lon": -60.68087,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.37225,
+      "lon": -53.91833,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.27329,
+      "lon": -53.86094,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -40.59916,
+      "lon": -57.05319,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.84687,
+      "lon": -55.50068,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.32822,
+      "lon": -54.2698,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -40.64035,
+      "lon": -56.95874,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.34196,
+      "lon": -53.84737,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.87584,
+      "lon": -54.61867,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.12916,
+      "lon": -59.45458,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.39392,
+      "lon": -55.83891,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -39.86819,
+      "lon": -63.69006,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.56227,
+      "lon": -54.85801,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -40.93509,
+      "lon": -55.51256,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.3371,
+      "lon": -53.89725,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.37733,
+      "lon": -54.279,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.05927,
+      "lon": -59.80702,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.95328,
+      "lon": -54.62624,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.34253,
+      "lon": -53.84826,
+      "horaArchivo": "2026-11-30T14:21:40+00:00",
       "tipo": "deteccion_satelital"
     }
   ]
