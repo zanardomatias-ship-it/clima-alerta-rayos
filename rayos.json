@@ -1,8 +1,81 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2026-12-03T12:39:00.817640+00:00",
+  "actualizadoEn": "2026-12-03T15:02:49.637232+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 0,
-  "rayos": []
+  "cantidad": 12,
+  "rayos": [
+    {
+      "lat": -22.27407,
+      "lon": -66.25416,
+      "horaArchivo": "2026-12-03T15:02:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.84091,
+      "lon": -66.36967,
+      "horaArchivo": "2026-12-03T15:02:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.30931,
+      "lon": -66.75594,
+      "horaArchivo": "2026-12-03T15:02:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.40257,
+      "lon": -66.07197,
+      "horaArchivo": "2026-12-03T15:01:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.2822,
+      "lon": -65.51814,
+      "horaArchivo": "2026-12-03T15:01:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.0176,
+      "lon": -65.48455,
+      "horaArchivo": "2026-12-03T15:01:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.57254,
+      "lon": -66.31258,
+      "horaArchivo": "2026-12-03T15:00:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.24192,
+      "lon": -66.08994,
+      "horaArchivo": "2026-12-03T15:00:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.59191,
+      "lon": -66.34182,
+      "horaArchivo": "2026-12-03T15:00:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.52512,
+      "lon": -66.20499,
+      "horaArchivo": "2026-12-03T15:00:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.38256,
+      "lon": -66.089,
+      "horaArchivo": "2026-12-03T14:59:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.01144,
+      "lon": -65.47677,
+      "horaArchivo": "2026-12-03T14:59:20+00:00",
+      "tipo": "deteccion_satelital"
+    }
+  ]
 }
