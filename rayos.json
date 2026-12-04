@@ -1,32 +1,158 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2026-12-04T16:32:08.519891+00:00",
+  "actualizadoEn": "2026-12-04T17:30:42.132036+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 4,
+  "cantidad": 25,
   "rayos": [
     {
-      "lat": -22.32527,
-      "lon": -66.50519,
-      "horaArchivo": "2026-12-04T16:29:40+00:00",
+      "lat": -21.58972,
+      "lon": -66.19798,
+      "horaArchivo": "2026-12-04T17:30:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.36551,
-      "lon": -66.62164,
-      "horaArchivo": "2026-12-04T16:29:20+00:00",
+      "lat": -26.46845,
+      "lon": -66.45021,
+      "horaArchivo": "2026-12-04T17:30:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -22.3089,
-      "lon": -66.49123,
-      "horaArchivo": "2026-12-04T16:28:40+00:00",
+      "lat": -22.35685,
+      "lon": -66.21524,
+      "horaArchivo": "2026-12-04T17:30:00+00:00",
       "tipo": "deteccion_satelital"
     },
     {
-      "lat": -21.41281,
-      "lon": -67.35083,
-      "horaArchivo": "2026-12-04T16:28:20+00:00",
+      "lat": -23.4264,
+      "lon": -66.24416,
+      "horaArchivo": "2026-12-04T17:29:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.57988,
+      "lon": -66.14329,
+      "horaArchivo": "2026-12-04T17:29:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.96898,
+      "lon": -66.22338,
+      "horaArchivo": "2026-12-04T17:29:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.65616,
+      "lon": -66.18553,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.99275,
+      "lon": -66.27829,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.59773,
+      "lon": -66.16859,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.2395,
+      "lon": -65.95369,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.35332,
+      "lon": -66.20599,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -23.11776,
+      "lon": -66.18692,
+      "horaArchivo": "2026-12-04T17:29:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -36.85214,
+      "lon": -70.30418,
+      "horaArchivo": "2026-12-04T17:28:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.53666,
+      "lon": -66.22643,
+      "horaArchivo": "2026-12-04T17:28:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.57993,
+      "lon": -66.14309,
+      "horaArchivo": "2026-12-04T17:28:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.36568,
+      "lon": -66.20167,
+      "horaArchivo": "2026-12-04T17:28:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -36.84553,
+      "lon": -70.30849,
+      "horaArchivo": "2026-12-04T17:28:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -26.47475,
+      "lon": -66.44985,
+      "horaArchivo": "2026-12-04T17:28:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.22342,
+      "lon": -65.92748,
+      "horaArchivo": "2026-12-04T17:27:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.58093,
+      "lon": -66.14142,
+      "horaArchivo": "2026-12-04T17:27:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -34.83186,
+      "lon": -69.8007,
+      "horaArchivo": "2026-12-04T17:27:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.96373,
+      "lon": -66.30717,
+      "horaArchivo": "2026-12-04T17:27:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.34587,
+      "lon": -66.16638,
+      "horaArchivo": "2026-12-04T17:27:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -26.45517,
+      "lon": -66.42568,
+      "horaArchivo": "2026-12-04T17:27:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.41441,
+      "lon": -66.246,
+      "horaArchivo": "2026-12-04T17:27:00+00:00",
       "tipo": "deteccion_satelital"
     }
   ]
