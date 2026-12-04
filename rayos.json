@@ -1,8 +1,15 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2026-12-04T14:22:17.452460+00:00",
+  "actualizadoEn": "2026-12-04T15:29:33.070307+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 0,
-  "rayos": []
+  "cantidad": 1,
+  "rayos": [
+    {
+      "lat": -35.51047,
+      "lon": -72.1487,
+      "horaArchivo": "2026-12-04T15:26:40+00:00",
+      "tipo": "deteccion_satelital"
+    }
+  ]
 }
