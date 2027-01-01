@@ -1,14 +1,68 @@
 {
   "fuente": "NOAA GOES-19 GLM",
-  "actualizadoEn": "2027-01-01T06:29:51.525549+00:00",
+  "actualizadoEn": "2027-01-01T15:17:34.765687+00:00",
   "region": "Argentina",
   "tipo": "actividad_electrica_satelital",
-  "cantidad": 1,
+  "cantidad": 10,
   "rayos": [
     {
-      "lat": -39.56604,
-      "lon": -72.53092,
-      "horaArchivo": "2027-01-01T06:27:00+00:00",
+      "lat": -23.8955,
+      "lon": -66.55627,
+      "horaArchivo": "2027-01-01T15:16:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.15274,
+      "lon": -53.81447,
+      "horaArchivo": "2027-01-01T15:16:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.51009,
+      "lon": -66.04427,
+      "horaArchivo": "2027-01-01T15:16:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.03074,
+      "lon": -53.75493,
+      "horaArchivo": "2027-01-01T15:16:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -25.46679,
+      "lon": -53.20584,
+      "horaArchivo": "2027-01-01T15:15:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -25.36279,
+      "lon": -53.32905,
+      "horaArchivo": "2027-01-01T15:15:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.10728,
+      "lon": -53.7527,
+      "horaArchivo": "2027-01-01T15:15:00+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -25.35531,
+      "lon": -53.3315,
+      "horaArchivo": "2027-01-01T15:14:40+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -22.04546,
+      "lon": -53.78321,
+      "horaArchivo": "2027-01-01T15:14:20+00:00",
+      "tipo": "deteccion_satelital"
+    },
+    {
+      "lat": -21.51161,
+      "lon": -66.009,
+      "horaArchivo": "2027-01-01T15:14:20+00:00",
       "tipo": "deteccion_satelital"
     }
   ]
